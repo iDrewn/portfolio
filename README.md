@@ -1,6 +1,6 @@
 # Portfolio
 
-A portfolio of my iOS apps: Leaf, Framedevice, Just Draw, Biokoll, Puckkoll, Ekebacken, Teknikveckan and VIcinity.
+A portfolio of my iOS apps: Leaf, Framedevice, Just Draw, Biokoll, Puckkoll, Ekebacken, Teknikveckan and Tailwise.
 
 Live site: https://idrewn.github.io/portfolio/
 
